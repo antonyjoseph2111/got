@@ -10,7 +10,7 @@
 	<p>
 		<p>
 			<sup>
-				Sindre's open source work is supported by the community.<br>Special thanks to:
+				Sindre's open source works is supported by the community.<br>Special thanks to:
 			</sup>
 		</p>
 		<br>
